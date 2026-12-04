@@ -6101,6 +6101,11 @@
           <h3 class="modal-title">Dark Mode</h3>
           <p class="modal-desc">Toggle dark mode</p>
         </div>
+        <div class="modal-item xmas-snow-toggle" id="xmas-snow-btn">
+          <div class="modal-icon"><i class="fas fa-snowflake"></i></div>
+          <h3 class="modal-title">Christmas Snow</h3>
+          <p class="modal-desc">Toggle snowfall (Dec only)</p>
+        </div>
         <div class="modal-item" id="coordinates-btn" data-url="./data/iframes/cords.html">
           <div class="modal-icon"><i class="fas fa-map-marker-alt"></i></div>
           <h3 class="modal-title">Coordinates</h3>
@@ -6226,6 +6231,11 @@
 
 
   <div class="home-corner-stack">
+    <div class="home-info-card" id="xmas-card">
+      <h3>Merry Christmas</h3>
+      <p>Happy holidays! Toggle the snowfall below.</p>
+      <button class="xmas-snow-toggle" id="xmas-snow-card-btn" style="margin-top:8px; padding:6px 12px; border-radius:8px; border:1px solid #3a3939; background:#262525; color:#e8e8e8; cursor:pointer; font-size:0.85rem;">Toggle Snow</button>
+    </div>
     <div class="home-info-card">
       <h3>Links</h3>
       <div class="home-links">
@@ -7255,6 +7265,7 @@
 
   <script src="./js/app.js"></script>
   <script src="./js/home.js"></script>
+  <script src="./js/christmas.js"></script>
   <script src="./js/creator.js"></script>
   <script src="./js/wiki.js"></script>
   <script src="./js/worldforge.js"></script>
