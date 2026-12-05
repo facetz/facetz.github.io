@@ -377,7 +377,7 @@ const homeRoot = document.getElementById('view-home');
     });
 
     document.querySelectorAll('.modal-item').forEach(item => {
-      if (item.id && item.id !== 'close-btn' && item.id !== 'record-btn' && item.id !== 'ai-assistant-btn' && item.id !== 'clipboard-btn' && item.id !== 'close-session-btn' && item.id !== 'xmas-snow-btn') {
+      if (item.id && item.id !== 'close-btn' && item.id !== 'record-btn' && item.id !== 'ai-assistant-btn' && item.id !== 'clipboard-btn' && item.id !== 'close-session-btn') {
         item.style.cursor = 'pointer';
         item.addEventListener('click', (e) => {
           if (item.id === 'metrics-btn') {

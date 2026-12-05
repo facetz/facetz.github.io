@@ -319,23 +319,6 @@ const document = new Proxy(__realDoc, {
       }
     });
 
-    document.addEventListener('DOMContentLoaded', function() {
-      const exploreBtn = document.getElementById('exploreBtn');
-      const guidesBtn = document.getElementById('guidesBtn');
-
-      if (exploreBtn) {
-        exploreBtn.addEventListener('click', function() {
-          window.FacetTools.open('ai-assistant');
-        });
-      }
-
-      if (guidesBtn) {
-        guidesBtn.addEventListener('click', function() {
-          showGuidesModal();
-        });
-      }
-    });
-
     function showGuidesModal() {
       const guidesContent = document.getElementById('guidesContent');
 

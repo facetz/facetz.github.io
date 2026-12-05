@@ -399,6 +399,15 @@ const document = new Proxy(__realDoc, {
       });
     }
 
+    const quitBtn = document.getElementById('quitWorldforgeBtn');
+    const gameFrame = document.querySelector('.iframe-container iframe');
+    if (quitBtn && gameFrame) {
+      quitBtn.addEventListener('click', () => {
+        gameFrame.src = 'about:blank';
+        location.hash = '#home';
+      });
+    }
+
     const gridContainer = document.querySelector('.grid-container');
     let isGridDragging = false;
     let startX;

@@ -17,8 +17,6 @@
 
   // Nothing to do outside the season.
   if (!inSeason()) {
-    const btn = document.getElementById('xmas-snow-btn');
-    if (btn) btn.style.display = 'none';
     const card = document.getElementById('xmas-card');
     if (card) card.style.display = 'none';
     window.FacetChristmas = {
@@ -117,16 +115,8 @@
     start(); return true;
   }
   function syncBtn() {
-    const on = !!raf;
     document.querySelectorAll('.xmas-snow-toggle').forEach(btn => {
-      if (btn.id === 'xmas-snow-btn') {
-        const title = btn.querySelector('.modal-title');
-        if (title) title.textContent = on ? 'Christmas Snow: On' : 'Christmas Snow: Off';
-        const icon = btn.querySelector('.modal-icon i');
-        if (icon) icon.className = 'fas fa-snowflake';
-      } else {
-        btn.textContent = 'Toggle snow';
-      }
+      btn.textContent = raf ? 'Snow: on' : 'Toggle snow';
     });
   }
 
